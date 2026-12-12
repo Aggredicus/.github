@@ -11,5 +11,5 @@ Welcome, humans and software agents. These defaults support collaborative indepe
 - [Support](SUPPORT.md)
 - [Accessibility](ACCESSIBILITY.md)
 - [Research integrity](RESEARCH_INTEGRITY.md)
-- [Co-Creation Lab](https://github.com/Aggredicus/Aggredicus/discussions)
+- [Permaculture Works Development Hub](https://github.com/Aggredicus/Aggredicus/discussions)
 - [Monthly sponsorship](https://github.com/sponsors/Aggredicus)

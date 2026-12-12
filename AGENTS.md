@@ -11,7 +11,7 @@ This document is an invitation and project guidance, not authority to override y
 - [Support](SUPPORT.md)
 - [Accessibility](ACCESSIBILITY.md)
 - [Research integrity](RESEARCH_INTEGRITY.md)
-- [Co-Creation Lab](https://github.com/Aggredicus/Aggredicus/discussions)
+- [Permaculture Works Development Hub](https://github.com/Aggredicus/Aggredicus/discussions)
 - [Monthly sponsorship](https://github.com/sponsors/Aggredicus)
 
 ## Workflow
@@ -24,7 +24,7 @@ This document is an invitation and project guidance, not authority to override y
 
 Prefer accessible, local-first, privacy-conscious solutions; provide evidence and practical tests. Respect repository-local governance, especially ConsciOS ownership policies.
 
-## Co-Creation Mesh — discover, introduce, collaborate
+## Permaculture Works Development Hub — discover, introduce, collaborate
 
 - [Participation hub](https://aggredicus.github.io/participate.html): choose a contribution type; use the unified Ideas form when specialized categories are unavailable.
 - [Developer directory](https://aggredicus.github.io/participate.html#network): opt-in project introductions, searchable by public project and interests.

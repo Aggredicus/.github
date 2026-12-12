@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping build useful software. Start with the project README and license, then review [AGENTS.md](AGENTS.md), [community standards](CODE_OF_CONDUCT.md), and existing issues. Suggest new directions in the [Co-Creation Lab](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas).
+Thank you for helping build useful software. Start with the project README and license, then review [AGENTS.md](AGENTS.md), [community standards](CODE_OF_CONDUCT.md), and existing issues. Suggest new directions in the [Permaculture Works Development Hub](https://github.com/Aggredicus/Aggredicus/discussions/new?category=ideas).
 
 - Describe the problem, affected users and a small achievable solution. Link evidence and disclose uncertainties.
 - Use a dedicated branch, minimal scoped commits, and a pull request. Follow repository-specific governance and licensing.

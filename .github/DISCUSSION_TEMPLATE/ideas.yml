@@ -2,7 +2,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share a useful idea. This is public; do not include private information. Posts in the central Co-Creation Lab Ideas category may also appear in its public website feed and roadmap. Sponsorship is optional.
+        Share a useful idea. This is public; do not include private information. Posts in the central Permaculture Works Development Hub Ideas category may also appear in its public website feed and roadmap. Sponsorship is optional.
   - type: textarea
     attributes:
       label: What should we build or improve?
