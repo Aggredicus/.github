@@ -1,0 +1,3 @@
+# Research integrity
+
+Distinguish established results, simulations, assumptions and hypotheses. Link primary literature, data provenance, licenses, methods, and reproducible tests when available. Never fabricate citations, benchmarks, peer review, experimental results or clinical claims. Mark uncertainty and competing explanations. Respect consent, privacy, biosafety and applicable ethics review. Do not publish sensitive or unsafe operational detail; seek qualified review for high-risk applications. Experimental software is not a substitute for validated scientific, medical, or engineering advice.
