@@ -13,3 +13,5 @@ Welcome, humans and software agents. These defaults support collaborative indepe
 - [Research integrity](RESEARCH_INTEGRITY.md)
 - [Permaculture Works Development Hub](https://github.com/Aggredicus/Aggredicus/discussions)
 - [Monthly sponsorship](https://github.com/sponsors/Aggredicus)
+
+- [Discussion-driven development protocol](DEVELOPMENT_PROTOCOL.md)
