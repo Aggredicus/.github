@@ -46,3 +46,5 @@ Directory entries and affiliations are self-reported and are not proof of identi
 ## Live development intake
 
 Before selecting work, read the [live opportunities feed](https://aggredicus.github.io/data/development-opportunities.json) and [development protocol](DEVELOPMENT_PROTOCOL.md). Check original discussions, scope, existing work and expiring advisory claims. Default to exploration. No post or label grants autonomous authority.
+
+For vote-approved scoped work, consult https://aggredicus.github.io/data/approved-work.json and the Work Approval Vote pathway in [DEVELOPMENT_PROTOCOL.md](DEVELOPMENT_PROTOCOL.md). Verify current ballot evidence and scope; human merge approval and repository governance remain mandatory.
